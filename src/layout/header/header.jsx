@@ -29,7 +29,7 @@ export const Header = () => {
                         </span>
                     </div>
                     <div className="w-[151px] flex gap-2 items-center bg-blue-600 text-white rounded-2xl px-4 py-2">
-                        <a className="flex" href="/profile">
+                        <a className="flex" href="/profile/subscribe">
                             <img src={icon3} alt="icon" />
                             <p className="text-white font-semibold">Кириш</p>
                         </a>

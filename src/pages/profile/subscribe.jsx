@@ -1,10 +1,7 @@
-import React, { useState } from "react";
+import React from "react";
 import subscribe from "../../assets/subscribe-img.svg";
 
 export const Subscribe = () => {
-    const [duration, setDuration] = useState("30 кун");
-    const [category, setCategory] = useState("Фантастика");
-
     return (
         <div className="max-w-[1000px] mx-auto py-10">
             <div className="w-[966px] h-[175px] bg-amber-700 rounded-2xl flex items-center justify-between px-10 mx-auto">
@@ -24,13 +21,9 @@ export const Subscribe = () => {
                         <label className="block text-[#555] text-[14px] mb-2">
                             Обуна давом этиш вақти
                         </label>
-                        <select
-                            value={duration}
-                            onChange={(e) => setDuration(e.target.value)}
-                            className="border border-gray-300 rounded-md py-2 px-3 w-[250px] text-[14px] text-gray-700 focus:ring-2 focus:ring-blue-500 focus:outline-none"
-                        >
+                        <select className="border border-gray-300 rounded-md py-2 px-3 w-[250px] text-[14px] text-gray-700 focus:ring-2 focus:ring-blue-500 focus:outline-none">
                             <option>15 кун</option>
-                            <option>30 кун</option>
+                            <option selected>30 кун</option>
                             <option>60 кун</option>
                         </select>
                     </div>
@@ -39,19 +32,15 @@ export const Subscribe = () => {
                         <label className="block text-[#555] text-[14px] mb-2">
                             Бўлимни танланг
                         </label>
-                        <select
-                            value={category}
-                            onChange={(e) => setCategory(e.target.value)}
-                            className="border border-gray-300 rounded-md py-2 px-3 w-[250px] text-[14px] text-gray-700 focus:ring-2 focus:ring-blue-500 focus:outline-none"
-                        >
-                            <option>Фантастика</option>
+                        <select className="border border-gray-300 rounded-md py-2 px-3 w-[250px] text-[14px] text-gray-700 focus:ring-2 focus:ring-blue-500 focus:outline-none">
+                            <option selected>Фантастика</option>
                             <option>Тарихий</option>
                             <option>Детектив</option>
                         </select>
                     </div>
 
                     <h4 className="text-[16px] font-semibold text-[#1a1a1a]">
-                        Обуна {duration} давом этади
+                        Обуна 30 кун давом этади
                     </h4>
                 </div>
 

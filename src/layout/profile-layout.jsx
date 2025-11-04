@@ -1,3 +1,4 @@
+import React from "react";
 import { NavLink, Outlet } from "react-router-dom";
 import profilImage from "../assets/person-img.png";
 import subscribe from "../assets/icons/subscribe.svg";
@@ -7,14 +8,6 @@ import saved from "../assets/icons/saved.svg";
 import settings from "../assets/icons/settings.svg";
 
 export const ProfileLayout = () => {
-    const menuItems = [
-        { path: "subscribe", label: "Обуна бўлиш", icon: subscribe },
-        { path: "xisob", label: "Э-Хисоб", icon: xisob },
-        { path: "books", label: "Китобларим", icon: bookIcon },
-        { path: "saved", label: "Сақланганлар", icon: saved },
-        { path: "settings", label: "Созламалар", icon: settings },
-    ];
-
     return (
         <div className="max-w-[1440px] mx-auto px-[75px]">
             <div className="flex items-center text-[14px] pb-[52px]">
@@ -48,29 +41,111 @@ export const ProfileLayout = () => {
             <div className="mt-[84px] flex gap-10">
                 <div className="w-[288px] bg-white rounded-2xl shadow-md border border-gray-100 py-6">
                     <ul className="flex flex-col gap-5">
-                        {menuItems.map((item, index) => (
-                            <li key={index}>
-                                <NavLink
-                                    to={item.path}
-                                    className={({ isActive }) =>
-                                        `flex items-center gap-4 pl-6 transition ${
-                                            isActive
-                                                ? "text-[#3f51b5] font-semibold"
-                                                : "text-gray-700 hover:text-[#3f51b5]"
-                                        }`
-                                    }
-                                >
-                                    <img
-                                        src={item.icon}
-                                        alt={item.label}
-                                        className="w-6 h-6"
-                                    />
-                                    <p className="text-[16px] font-medium">
-                                        {item.label}
-                                    </p>
-                                </NavLink>
-                            </li>
-                        ))}
+                        <li>
+                            <NavLink
+                                to="subscribe"
+                                className={({ isActive }) =>
+                                    `flex items-center gap-4 pl-6 transition ${
+                                        isActive
+                                            ? "text-[#3f51b5] font-semibold"
+                                            : "text-gray-700 hover:text-[#3f51b5]"
+                                    }`
+                                }
+                            >
+                                <img
+                                    src={subscribe}
+                                    alt="Обуна бўлиш"
+                                    className="w-6 h-6"
+                                />
+                                <p className="text-[16px] font-medium">
+                                    Обуна бўлиш
+                                </p>
+                            </NavLink>
+                        </li>
+                        <li>
+                            <NavLink
+                                to="xisob"
+                                className={({ isActive }) =>
+                                    `flex items-center gap-4 pl-6 transition ${
+                                        isActive
+                                            ? "text-[#3f51b5] font-semibold"
+                                            : "text-gray-700 hover:text-[#3f51b5]"
+                                    }`
+                                }
+                            >
+                                <img
+                                    src={xisob}
+                                    alt="Э-Хисоб"
+                                    className="w-6 h-6"
+                                />
+                                <p className="text-[16px] font-medium">
+                                    Э-Хисоб
+                                </p>
+                            </NavLink>
+                        </li>
+                        <li>
+                            <NavLink
+                                to="books"
+                                className={({ isActive }) =>
+                                    `flex items-center gap-4 pl-6 transition ${
+                                        isActive
+                                            ? "text-[#3f51b5] font-semibold"
+                                            : "text-gray-700 hover:text-[#3f51b5]"
+                                    }`
+                                }
+                            >
+                                <img
+                                    src={bookIcon}
+                                    alt="Китобларим"
+                                    className="w-6 h-6"
+                                />
+                                <p className="text-[16px] font-medium">
+                                    Китобларим
+                                </p>
+                            </NavLink>
+                        </li>
+                        <li>
+                            <NavLink
+                                to="saved"
+                                className={({ isActive }) =>
+                                    `flex items-center gap-4 pl-6 transition ${
+                                        isActive
+                                            ? "text-[#3f51b5] font-semibold"
+                                            : "text-gray-700 hover:text-[#3f51b5]"
+                                    }`
+                                }
+                            >
+                                <img
+                                    src={saved}
+                                    alt="Сақланганлар"
+                                    className="w-6 h-6"
+                                />
+                                <p className="text-[16px] font-medium">
+                                    Сақланганлар
+                                </p>
+                            </NavLink>
+                        </li>
+                        <li>
+                            <NavLink
+                                to="settings"
+                                className={({ isActive }) =>
+                                    `flex items-center gap-4 pl-6 transition ${
+                                        isActive
+                                            ? "text-[#3f51b5] font-semibold"
+                                            : "text-gray-700 hover:text-[#3f51b5]"
+                                    }`
+                                }
+                            >
+                                <img
+                                    src={settings}
+                                    alt="Созламалар"
+                                    className="w-6 h-6"
+                                />
+                                <p className="text-[16px] font-medium">
+                                    Созламалар
+                                </p>
+                            </NavLink>
+                        </li>
                     </ul>
                 </div>
 
